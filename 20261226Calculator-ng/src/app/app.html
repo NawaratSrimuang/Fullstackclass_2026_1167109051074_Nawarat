@@ -1,0 +1,12 @@
+<div>
+    ตัวแปรที่ 1: <input type="text" [(ngModel)]="num1" />
+</div>
+<div>
+    Operator (+, -, *, /): <input type="text" [(ngModel)]="operator" />
+</div>
+<div>
+    ตัวแปรที่ 2: <input type="text" [(ngModel)]="num2" />
+</div>
+<button (click)="calculate()">คำนวณ</button>
+
+<app-history-list [histories]="histories"></app-history-list>
